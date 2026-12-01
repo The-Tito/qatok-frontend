@@ -997,24 +997,15 @@
     white-space: normal;
   }
 
+  /* Una sola columna: las opciones van debajo del planteamiento. */
   .step {
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 40px;
-    width: min(100% - 64px, 1120px);
+    gap: 32px;
+    width: min(100% - 64px, 760px);
     padding: 36px 0 56px;
   }
 
   .step-situation {
-    flex: 1 1 520px;
-    min-width: 0;
     gap: 20px;
-  }
-
-  .step-decision {
-    flex: 1 1 380px;
-    min-width: 0;
   }
 
   .step-title {
