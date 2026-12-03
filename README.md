@@ -66,11 +66,13 @@ Configura `NEXT_PUBLIC_API_URL` antes de compilar. Next.js incorpora ese valor e
 
 El diseño de todas las pantallas, el sistema visual y el plan de implementación están en [docs/diseno/](docs/diseno/README.md).
 
-| Qué ya está listo en el backend | Dónde |
+| Documentación en el backend | Dónde |
 |---|---|
-| Contrato de los endpoints, con ejemplos JSON para simularlos mientras no existan | `docs/api/contrato-v0.md` |
-| Formato de error y códigos HTTP | `context/convenciones.md` §5 |
-| Plan y forma de trabajo (gitflow, commits, PR) | `context/plan-trabajo.md`, `context/como-trabajar.md` |
+| Contrato de los endpoints, con entradas, salidas y errores | [`docs/api/contrato-v0.md`](https://github.com/The-Tito/qatok-backend/blob/develop/docs/api/contrato-v0.md) |
+| Formato de error y códigos HTTP | [`context/convenciones.md` §5](https://github.com/The-Tito/qatok-backend/blob/develop/context/convenciones.md) |
+| Arquitectura y selección tecnológica | [`docs/arquitectura.md`](https://github.com/The-Tito/qatok-backend/blob/develop/docs/arquitectura.md) |
+| Despliegue de evaluación | [`docs/despliegue.md`](https://github.com/The-Tito/qatok-backend/blob/develop/docs/despliegue.md) |
+| Plan y forma de trabajo (gitflow, commits, PR) | [`context/plan-trabajo.md`](https://github.com/The-Tito/qatok-backend/blob/develop/context/plan-trabajo.md), [`context/como-trabajar.md`](https://github.com/The-Tito/qatok-backend/blob/develop/context/como-trabajar.md) |
 
 ## Forma de trabajo
 
